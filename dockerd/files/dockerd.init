@@ -195,7 +195,7 @@ process_config() {
 		return 0
 	}
 
-	config_get data_root globals data_root "/opt/docker/"
+	config_get data_root globals data_root "/mnt/mmcblk0p24/docker/"
 	config_get log_level globals log_level "warn"
 	config_get_bool nftables globals nftables "1"
 

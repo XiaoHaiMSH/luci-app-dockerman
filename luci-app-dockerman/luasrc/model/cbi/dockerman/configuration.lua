@@ -28,7 +28,7 @@ if nixio.fs.access("/usr/bin/dockerd") and not m.uci:get_bool("dockerd", "docker
 
 	o = s:option(Value, "data_root",
 		translate("Docker Root Dir"))
-	o.placeholder = "/opt/docker/"
+	o.placeholder = "/mnt/mmcblk0p24/docker/"
 	o:depends("remote_endpoint", 0)
 
 	o = s:option(Value, "bip",
